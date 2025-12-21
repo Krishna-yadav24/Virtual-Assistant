@@ -4,7 +4,7 @@ import axios from 'axios'
 import { IoMdArrowBack } from "react-icons/io";
 import { useNavigate } from 'react-router-dom';
 function Customize2() {
-    const {userData,backendImage,selectedImage,serverUrl,setUserData} =useContext(userDataContext)
+    const {userData,backendImage,selectImage,serverUrl,setUserData} =useContext(userDataContext)
     const [assistantName,setAssistantName]=useState(userData?.AssistantName|| "")
     const [loading,setLoading]=useState(false)
     const navigate=useNavigate()
@@ -16,7 +16,7 @@ function Customize2() {
             if(backendImage){
                  formData.append("assistantImage",backendImage)
             }else{
-                formData.append("imageUrl",selectedImage)
+                formData.append("imageUrl",selectImage)
             }
             const result=await axios.post(`${serverUrl}/api/user/update`,formData,{withCredentials:true})
 setLoading(false)

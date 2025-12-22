@@ -6,7 +6,7 @@ import axios from "axios"; // <-- add this
 export const userDataContext=createContext()
 
 function UserContext({children}) {
-    const serverUrl="https://virtual-assistant-backend-xzfo.onrender.com"
+    const serverUrl="https://virtual-assistant-backend-rn9a.onrender.com"
     const [userData,setUserData] = useState(null)
     const [frontendImage,setFrontendImage]=useState(null)
       const [backendImage,setBackendImage]=useState(null)

@@ -70,20 +70,6 @@ The assistant can understand user queries using AI and respond intelligently wit
 }
 ```
 ---
-
-## ⚙️ Installation & Setup
-```bash
-# Clone the repository
-git clone https://github.com/your-username/your-repo
-# Navigate to project
-cd your-repo
-# Install dependencies
-npm install
-# Start backend
-npm run server
-# Start frontend
-npm start
-```
 ## 🧠 Key Learnings
 * Implemented JWT-based authentication
 * Integrated AI APIs with structured prompts
